@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<title>A Study in Scarlet by Arthur Conan Doyle</title>
+<defs><clipPath id="medallion"><circle r="166"/></clipPath></defs>
+<rect width="600" height="900" fill="#96273a"/>
+<g fill="none" stroke="#fcb295">
+  <rect x="20" y="20" width="560" height="860" stroke-width="3"/>
+  <rect x="28" y="28" width="544" height="844"/>
+  <path d="M104 69H190M410 69H496M112 817H488" stroke-width="2"/>
+</g>
+<g transform="translate(300 0)" fill="#f5e7d2" text-anchor="middle" font-family="Georgia, serif">
+  <text y="76" font-size="19" letter-spacing="6">EX LIBRIS</text>
+  <text y="176.8" font-size="81">A Study</text>
+<text y="261.0" font-size="81">in Scarlet</text>
+  <g transform="translate(0 511)">
+    <circle r="177" stroke="#fcb295" stroke-width="3" fill="none"/><circle r="168" stroke="#f5e7d2" stroke-width="1.5" fill="none"/>
+    <g clip-path="url(#medallion)"><g transform="rotate(0)"><path fill="#fcb295" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#f5e7d2" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(45)"><path fill="#fcb295" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#f5e7d2" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(90)"><path fill="#fcb295" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#f5e7d2" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(135)"><path fill="#fcb295" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#f5e7d2" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(180)"><path fill="#fcb295" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#f5e7d2" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(225)"><path fill="#fcb295" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#f5e7d2" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(270)"><path fill="#fcb295" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#f5e7d2" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(315)"><path fill="#fcb295" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#f5e7d2" d="M0 -158L-31 -76L0 -36Z"/></g><g transform="rotate(0)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f5e7d2"/></g>
+<g transform="rotate(45)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f5e7d2"/></g>
+<g transform="rotate(90)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f5e7d2"/></g>
+<g transform="rotate(135)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f5e7d2"/></g>
+<g transform="rotate(180)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f5e7d2"/></g>
+<g transform="rotate(225)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f5e7d2"/></g>
+<g transform="rotate(270)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f5e7d2"/></g>
+<g transform="rotate(315)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f5e7d2"/></g><circle r="26" stroke="#f5e7d2" stroke-width="4" fill="none"/></g>
+  </g>
+  <text y="777" font-size="32" letter-spacing="2">ARTHUR CONAN DOYLE</text>
+  <text y="853" fill="#f5e7d2" font-size="19" letter-spacing="4">16</text>
+</g>
+</svg>

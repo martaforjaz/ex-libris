@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<title>Oliver Twist by Charles Dickens</title>
+<defs><clipPath id="medallion"><circle r="166"/></clipPath></defs>
+<rect width="600" height="900" fill="#7b412b"/>
+<g fill="none" stroke="#dfae81">
+  <rect x="20" y="20" width="560" height="860" stroke-width="3"/>
+  <rect x="28" y="28" width="544" height="844"/>
+  <path d="M104 69H190M410 69H496M112 817H488" stroke-width="2"/>
+</g>
+<g transform="translate(300 0)" fill="#f9e1bd" text-anchor="middle" font-family="Georgia, serif">
+  <text y="76" font-size="19" letter-spacing="6">EX LIBRIS</text>
+  <text y="214.8" font-size="68">Oliver Twist</text>
+  <g transform="translate(0 511)">
+    <circle r="177" stroke="#dfae81" stroke-width="3" fill="none"/><circle r="168" stroke="#f9e1bd" stroke-width="1.5" fill="none"/>
+    <g clip-path="url(#medallion)"><circle cx="52" cy="-55" r="74" fill="#dfae81"/><path d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f9e1bd" transform="translate(-84 -84) scale(.6)"/>
+    <path d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#f9e1bd" transform="translate(98 -24) scale(.38)"/><path d="M-170 66L-70 -72L10 15L85 -47L182 58V174H-170Z" fill="#f9e1bd"/>
+        <path d="M-155 65L-70 -72L-18 73Z M20 117L85 -47L156 124Z" fill="#7b412b" opacity=".33"/><path d="M-172 110L8 32L172 93" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 120L8 42L172 103" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 130L8 52L172 113" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 140L8 62L172 123" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 150L8 72L172 133" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 160L8 82L172 143" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 170L8 92L172 153" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 180L8 102L172 163" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 190L8 112L172 173" stroke="#7b412b" stroke-width="3" fill="none"/>
+<path d="M-172 200L8 122L172 183" stroke="#7b412b" stroke-width="3" fill="none"/></g>
+  </g>
+  <text y="777" font-size="32" letter-spacing="2">CHARLES DICKENS</text>
+  <text y="853" fill="#f9e1bd" font-size="19" letter-spacing="4">15</text>
+</g>
+</svg>

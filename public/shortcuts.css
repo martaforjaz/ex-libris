@@ -1,0 +1,15 @@
+.shortcuts.wrap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 24px;border-top:1px solid #dce4e0;padding:14px 0 calc(24px + env(safe-area-inset-bottom))}
+.shortcuts button{color:#166553;font-size:15px;font-weight:500;min-height:44px;padding:6px}
+.shortcuts button:hover{text-decoration:underline}
+.shortcuts button svg{width:17px;height:17px}
+.shortcuts span{width:100%;font-size:14px;color:#53626a;text-align:center;overflow-wrap:anywhere;user-select:all}
+#installGuide{width:min(440px,92vw);padding:26px;max-height:90dvh;overflow:auto}
+#installGuide img{border-radius:14px;float:left;margin:0 15px 16px 0}
+#installGuide h2{font:normal 28px Georgia,serif;color:#103d36;margin:0 0 6px}
+#installGuide p{font-size:15px;color:#53626a;margin:0 0 18px}
+#installGuide details{clear:both;margin:10px 0 0}
+#installGuide summary{font-size:16px;color:#146653}
+#installGuide ol{padding-left:24px;margin-bottom:14px}
+#installGuide li{line-height:1.45;margin:8px 0;font-size:16px}
+#installGuide button{width:100%;margin-top:20px}
+@media (max-width:480px){.shortcuts.wrap{flex-direction:column}}

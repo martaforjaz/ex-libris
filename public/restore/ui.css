@@ -1,0 +1,47 @@
+#newBook .pick{align-items:center;gap:16px}
+#newBook .cover-book{font:18px Georgia,serif;margin:0 0 16px;color:var(--green)}
+#works [data-replace],#works [data-authors]{display:block;color:var(--green)}
+#addAuthor{color:var(--green);font-size:15px;font-weight:600;min-height:42px;padding:6px 2px}
+#newBook label:has(#newAuthor){margin-bottom:0}
+.coauthor{display:flex;align-items:flex-end;gap:6px}
+.form .coauthor label{flex:1;min-width:0;margin:4px 0 0}
+.remove-author{width:40px;height:42px;margin-bottom:6px;border-radius:8px;color:var(--muted);font:24px/1 system-ui}
+.remove-author:hover,#addAuthor:hover{background:#edf6f2}
+#authorHint{margin:0 0 10px;line-height:1.45;font-size:14px}
+#authorForm .book-info{margin-bottom:18px}
+#authorForm .book-info>div{min-width:0;overflow-wrap:anywhere}
+#authorForm section button{font-size:15px;padding:10px 12px}
+@media(max-width:600px){
+ #newBook:has(.coauthor-name){padding-top:10px}
+ #newBook:has(.coauthor-name) label{margin:5px 0 0}
+ #newBook:has(.coauthor-name) #bookNotice{margin:5px 0}
+ #newBook:has(.coauthor-name) section{margin-top:9px}
+ #newBook:has(.coauthor-name) #authorHint{margin-bottom:3px}
+}
+#newBook #preview{width:clamp(90px,30vw,130px);height:auto;aspect-ratio:2/3;padding:0;cursor:zoom-in;box-shadow:0 2px 7px #17281f19}
+#newBook #preview:disabled{cursor:default;box-shadow:none}
+#newBook #preview img{min-width:0;display:block}
+#newBook .photo-actions{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+#newBook .photo-actions button{min-height:40px;line-height:1.22;font-size:14px}
+#newBook #scan{font-size:14px;line-height:1.35;margin:0}
+#photoResult{font-size:15px;font-weight:600;color:var(--green)}
+#photoTools{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#photoTools button{color:var(--green);min-height:40px}
+#newBook #cropWarning{color:#874720;margin:3px 0 10px}
+#newBook.enlarged .pick{flex-direction:column}
+#newBook.enlarged #preview{width:100%;height:min(43dvh,410px);cursor:zoom-out;box-shadow:none}
+#newBook.enlarged .photo-actions{display:none}
+#newBook.enlarged #photoTools{margin-top:4px}
+#newBook.has-photo label{margin-top:4px}
+@media(hover:none),(pointer:coarse){
+ #newBook #shoot{background:#155f50;color:white;font-weight:600;border-color:#155f50}
+ #newBook .photo-actions button{width:100%;min-height:44px;padding:8px 4px}
+ #newBook .pick{gap:12px}
+}
+@media(max-width:365px){
+ #newBook .pick{gap:10px}
+ #newBook .photo-actions{gap:5px}
+ #newBook .photo-actions button{font-size:14px}
+ #newBook section{gap:6px}
+ #newBook section button{padding:9px}
+}

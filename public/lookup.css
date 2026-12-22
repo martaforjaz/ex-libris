@@ -1,0 +1,10 @@
+#newBook .book-lookup{border-top:1px solid #dce5e3;margin-top:8px;padding:0}
+#newBook .book-lookup summary{color:var(--green);font-size:16px;font-weight:600;cursor:pointer;padding:13px 0}
+#newBook .book-lookup p{margin:0 0 10px;font-size:14px;line-height:1.45}
+#newBook .book-lookup button{font-size:16px;min-height:44px}
+#newBook .book-lookup [data-scan]{width:100%}
+#newBook .isbn-entry{display:flex;align-items:center;gap:8px;margin:10px 0 0}
+#newBook .isbn-entry input{min-width:0;flex:1;font-size:16px;border:1px solid #c9d5d2;padding:11px;border-radius:8px}
+#newBook [data-results] button{display:block;text-align:left;width:100%;padding:12px;background:#f2f7f5;border-radius:8px;margin-bottom:8px;color:#173e35;overflow-wrap:anywhere}
+#newBook [data-results] button:hover{background:#e2f1ec}
+#newBook [data-results] small{display:block;margin-top:4px;color:#455e5b;font-size:14px}

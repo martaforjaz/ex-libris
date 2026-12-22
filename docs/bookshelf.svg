@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+<title>Ex Libris demo shelf</title>
+<desc>Illustration of the demo books, grouped by author, with the novels of Charles Dickens highlighted.</desc>
+<defs>
+  <linearGradient id="cloth">
+    <stop stop-opacity=".26"/>
+    <stop offset=".09" stop-color="#fff" stop-opacity=".13"/>
+    <stop offset=".24" stop-color="#fff" stop-opacity=".025"/>
+    <stop offset=".83" stop-opacity="0"/>
+    <stop offset=".97" stop-opacity=".12"/>
+    <stop offset="1" stop-opacity=".34"/>
+  </linearGradient>
+  <linearGradient id="shelf" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#e6dfce"/>
+    <stop offset=".72" stop-color="#ded6c2"/>
+    <stop offset="1" stop-color="#cdc2aa"/>
+  </linearGradient>
+  <linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#432c12" stop-opacity=".13"/>
+    <stop offset="1" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="1100" height="340" rx="12" fill="#faf8f1"/>
+<rect x="30" y="317" width="1040" height="13" fill="url(#shadow)"/>
+<rect x="21" y="308" width="1058" height="10" rx="3" fill="url(#shelf)"/>
+<g transform="translate(38 84)">
+    <rect width="47" height="224" rx="3" fill="#963e43"/>
+
+    <g fill="#fff4d9" font-size="16" font-weight="bold" transform="translate(23.5 106) rotate(-90)"><text y="5.0">Little Women</text></g>
+    <g transform="translate(23.5 208)" fill="#efb385" color="#efb385"><path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z"/></g>
+    <rect width="47" height="224" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(85 100)">
+    <rect width="41" height="208" rx="3" fill="#d2e3d8"/>
+    <path d="M3 8H38M3 11H38" stroke="#b3523e" stroke-width="1"/>
+    <g fill="#164534" font-size="16" font-weight="bold" transform="translate(20.5 98) rotate(-90)"><text y="5.0">Emma</text></g>
+    <g transform="translate(20.5 192)" fill="#b3523e" color="#b3523e"><path d="M0 -6L5 0L0 6L-5 0Z"/></g>
+    <rect width="41" height="208" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(126 118)">
+    <rect width="35" height="190" rx="3" fill="#f3dfb9"/>
+    <path d="M3 8H32M3 11H32" stroke="#aa5f51" stroke-width="1"/>
+    <g fill="#542943" font-size="16" font-weight="bold" transform="translate(17.5 89) rotate(-90)"><text y="5.0">Persuasion</text></g>
+    <g transform="translate(17.5 174)" fill="#aa5f51" color="#aa5f51"><circle r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle r="1.8"/></g>
+    <rect width="35" height="190" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(161 89)">
+    <rect width="45" height="219" rx="3" fill="#284957"/>
+
+    <g fill="#fff0d4" font-size="15" font-weight="bold" transform="translate(22.5 103.5) rotate(-90)"><text y="4.7">Pride and Prejudice</text></g>
+    <g transform="translate(22.5 203)" fill="#dfa05e" color="#dfa05e"><path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z"/></g>
+    <rect width="45" height="219" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(206 105)">
+    <rect width="42" height="203" rx="3" fill="#ab5738"/>
+    <path d="M3 8H39M3 11H39" stroke="#efd2a0" stroke-width="1"/>
+    <g fill="#fff5dd" font-size="14" font-weight="bold" transform="translate(21 95.5) rotate(-90)"><text y="-3.2">Sense and</text><text y="11.8">Sensibility</text></g>
+    <g transform="translate(21 187)" fill="#efd2a0" color="#efd2a0"><path d="M0 -6L5 0L0 6L-5 0Z"/></g>
+    <rect width="42" height="203" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(248 126)">
+    <rect width="37" height="182" rx="3" fill="#ebe7d6"/>
+    <path d="M3 8H34M3 11H34" stroke="#b25b43" stroke-width="1"/>
+    <g fill="#203e47" font-size="16" font-weight="bold" transform="translate(18.5 85) rotate(-90)"><text y="5.0">Agnes Grey</text></g>
+    <g transform="translate(18.5 166)" fill="#b25b43" color="#b25b43"><circle r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle r="1.8"/></g>
+    <rect width="37" height="182" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(285 78)">
+    <rect width="49" height="230" rx="3" fill="#273339"/>
+
+    <g fill="#f5dfba" font-size="16" font-weight="bold" transform="translate(24.5 109) rotate(-90)"><text y="5.0">Jane Eyre</text></g>
+    <g transform="translate(24.5 214)" fill="#d88668" color="#d88668"><path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z"/></g>
+    <rect width="49" height="230" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(334 88)">
+    <rect width="45" height="220" rx="3" fill="#576389"/>
+    <path d="M3 8H42M3 11H42" stroke="#ddba83" stroke-width="1"/>
+    <g fill="#fbf2e0" font-size="16" font-weight="bold" transform="translate(22.5 104) rotate(-90)"><text y="5.0">Villette</text></g>
+    <g transform="translate(22.5 204)" fill="#ddba83" color="#ddba83"><path d="M0 -6L5 0L0 6L-5 0Z"/></g>
+    <rect width="45" height="220" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(379 108)">
+    <rect width="41" height="200" rx="3" fill="#38564a"/>
+    <path d="M3 8H38M3 11H38" stroke="#c5ae72" stroke-width="1"/>
+    <g fill="#fff2cf" font-size="15" font-weight="bold" transform="translate(20.5 94) rotate(-90)"><text y="4.7">Wuthering Heights</text></g>
+    <g transform="translate(20.5 184)" fill="#c5ae72" color="#c5ae72"><circle r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle r="1.8"/></g>
+    <rect width="41" height="200" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(420 114)">
+    <rect width="38" height="194" rx="3" fill="#e6ca73"/>
+
+    <g fill="#24433c" font-size="14" font-weight="bold" transform="translate(19 91) rotate(-90)"><text y="-3.2">The Secret</text><text y="11.8">Garden</text></g>
+    <g transform="translate(19 178)" fill="#a44d36" color="#a44d36"><path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z"/></g>
+    <rect width="38" height="194" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(458 95)">
+    <rect width="41" height="213" rx="3" fill="#21536a"/>
+    <path d="M3 8H38M3 11H38" stroke="#f19280" stroke-width="1"/>
+    <g fill="#faf0dc" font-size="14" font-weight="bold" transform="translate(20.5 100.5) rotate(-90)"><text y="-3.2">Alice’s Adventures</text><text y="11.8">in Wonderland</text></g>
+    <g transform="translate(20.5 197)" fill="#f19280" color="#f19280"><path d="M0 -6L5 0L0 6L-5 0Z"/></g>
+    <rect width="41" height="213" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(499 103)">
+    <rect width="38" height="205" rx="3" fill="#b6393f"/>
+    <path d="M3 8H35M3 11H35" stroke="#ffc29f" stroke-width="1"/>
+    <g fill="#fff1d7" font-size="14" font-weight="bold" transform="translate(19 96.5) rotate(-90)"><text y="-3.2">Through the</text><text y="11.8">Looking-Glass</text></g>
+    <g transform="translate(19 189)" fill="#ffc29f" color="#ffc29f"><circle r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle r="1.8"/></g>
+    <rect width="38" height="205" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(537 104)">
+    <rect width="34" height="204" rx="3" fill="#143d32"/>
+
+    <g fill="#f3e6c6" font-size="15" font-weight="bold" transform="translate(17 96) rotate(-90)"><text y="4.7">A Christmas Carol</text></g>
+    <g transform="translate(17 188)" fill="#d29755" color="#d29755"><path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z"/></g>
+    <rect width="34" height="204" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(571 61)">
+    <rect width="51" height="247" rx="3" fill="#b7ccd0"/>
+    <path d="M3 8H48M3 11H48" stroke="#aa5134" stroke-width="1"/>
+    <g fill="#203342" font-size="15" font-weight="bold" transform="translate(25.5 117.5) rotate(-90)"><text y="4.7">Great Expectations</text></g>
+    <g transform="translate(25.5 231)" fill="#aa5134" color="#aa5134"><path d="M0 -6L5 0L0 6L-5 0Z"/></g>
+    <rect width="51" height="247" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(622 69)">
+    <rect width="46" height="239" rx="3" fill="#7b412b"/>
+    <path d="M3 8H43M3 11H43" stroke="#dfae81" stroke-width="1"/>
+    <g fill="#f9e1bd" font-size="16" font-weight="bold" transform="translate(23 113.5) rotate(-90)"><text y="5.0">Oliver Twist</text></g>
+    <g transform="translate(23 223)" fill="#dfae81" color="#dfae81"><circle r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle r="1.8"/></g>
+    <rect width="46" height="239" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(668 110)">
+    <rect width="38" height="198" rx="3" fill="#96273a"/>
+
+    <g fill="#f5e7d2" font-size="14" font-weight="bold" transform="translate(19 93) rotate(-90)"><text y="-3.2">A Study</text><text y="11.8">in Scarlet</text></g>
+    <g transform="translate(19 182)" fill="#fcb295" color="#fcb295"><path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z"/></g>
+    <rect width="38" height="198" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(706 96)">
+    <rect width="42" height="212" rx="3" fill="#242f36"/>
+    <path d="M3 8H39M3 11H39" stroke="#bd8e48" stroke-width="1"/>
+    <g fill="#efe5cb" font-size="14" font-weight="bold" transform="translate(21 100) rotate(-90)"><text y="-3.2">The Hound of</text><text y="11.8">the Baskervilles</text></g>
+    <g transform="translate(21 196)" fill="#bd8e48" color="#bd8e48"><path d="M0 -6L5 0L0 6L-5 0Z"/></g>
+    <rect width="42" height="212" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(748 79)">
+    <rect width="53" height="229" rx="3" fill="#f1debf"/>
+    <path d="M3 8H50M3 11H50" stroke="#b25236" stroke-width="1"/>
+    <g fill="#55293b" font-size="16" font-weight="bold" transform="translate(26.5 108.5) rotate(-90)"><text y="5.0">Middlemarch</text></g>
+    <g transform="translate(26.5 213)" fill="#b25236" color="#b25236"><circle r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle r="1.8"/></g>
+    <rect width="53" height="229" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(801 91)">
+    <rect width="44" height="217" rx="3" fill="#486448"/>
+
+    <g fill="#fff5df" font-size="14" font-weight="bold" transform="translate(22 102.5) rotate(-90)"><text y="-3.2">Far from the</text><text y="11.8">Madding Crowd</text></g>
+    <g transform="translate(22 201)" fill="#e9bc7d" color="#e9bc7d"><path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z"/></g>
+    <rect width="44" height="217" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(845 78)">
+    <rect width="52" height="230" rx="3" fill="#1d344c"/>
+    <path d="M3 8H49M3 11H49" stroke="#71b6ba" stroke-width="1"/>
+    <g fill="#fff3d9" font-size="16" font-weight="bold" transform="translate(26 109) rotate(-90)"><text y="5.0">Moby-Dick</text></g>
+    <g transform="translate(26 214)" fill="#71b6ba" color="#71b6ba"><path d="M0 -6L5 0L0 6L-5 0Z"/></g>
+    <rect width="52" height="230" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(897 105)">
+    <rect width="41" height="203" rx="3" fill="#ccceab"/>
+    <path d="M3 8H38M3 11H38" stroke="#875132" stroke-width="1"/>
+    <g fill="#192f2d" font-size="16" font-weight="bold" transform="translate(20.5 95.5) rotate(-90)"><text y="5.0">Frankenstein</text></g>
+    <g transform="translate(20.5 187)" fill="#875132" color="#875132"><circle r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle r="1.8"/></g>
+    <rect width="41" height="203" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(938 88)">
+    <rect width="48" height="220" rx="3" fill="#301d30"/>
+
+    <g fill="#ffe7c6" font-size="16" font-weight="bold" transform="translate(24 104) rotate(-90)"><text y="5.0">Dracula</text></g>
+    <g transform="translate(24 204)" fill="#df6559" color="#df6559"><path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z"/></g>
+    <rect width="48" height="220" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(986 121)">
+    <rect width="36" height="187" rx="3" fill="#e29d5d"/>
+    <path d="M3 8H33M3 11H33" stroke="#733f39" stroke-width="1"/>
+    <g fill="#172e3f" font-size="14" font-weight="bold" transform="translate(18 87.5) rotate(-90)"><text y="-3.2">The Time</text><text y="11.8">Machine</text></g>
+    <g transform="translate(18 171)" fill="#733f39" color="#733f39"><path d="M0 -6L5 0L0 6L-5 0Z"/></g>
+    <rect width="36" height="187" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(1022 102)">
+    <rect width="40" height="206" rx="3" fill="#144744"/>
+    <path d="M3 8H37M3 11H37" stroke="#deab67" stroke-width="1"/>
+    <g fill="#ffedd8" font-size="14" font-weight="bold" transform="translate(20 97) rotate(-90)"><text y="-3.2">The Picture</text><text y="11.8">of Dorian Gray</text></g>
+    <g transform="translate(20 190)" fill="#deab67" color="#deab67"><circle r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle r="1.8"/></g>
+    <rect width="40" height="206" rx="3" fill="url(#cloth)" stroke="#191810" stroke-opacity=".16"/>
+  </g>
+<g transform="translate(602.5 0)">
+  <text y="33" fill="#164e41" font-size="23" font-weight="bold">Dickens</text>
+  <path d="M-105 25H-57M57 25H105" stroke="#b98a46" stroke-width="1.25"/>
+  <path d="M0 42L5 47L0 52L-5 47Z" fill="#aa7937"/>
+</g>
+<rect x="537" y="310" width="131" height="6" rx="1" fill="#216453"/>
+</svg>

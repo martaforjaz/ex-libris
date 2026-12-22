@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<title>The Secret Garden by Frances Hodgson Burnett</title>
+<defs><clipPath id="medallion"><circle r="166"/></clipPath></defs>
+<rect width="600" height="900" fill="#e6ca73"/>
+<g fill="none" stroke="#a44d36">
+  <rect x="20" y="20" width="560" height="860" stroke-width="3"/>
+  <rect x="28" y="28" width="544" height="844"/>
+  <path d="M104 69H190M410 69H496M112 817H488" stroke-width="2"/>
+</g>
+<g transform="translate(300 0)" fill="#24433c" text-anchor="middle" font-family="Georgia, serif">
+  <text y="76" font-size="19" letter-spacing="6">EX LIBRIS</text>
+  <text y="176.8" font-size="81">The Secret</text>
+<text y="261.0" font-size="81">Garden</text>
+  <g transform="translate(0 511)">
+    <circle r="177" stroke="#a44d36" stroke-width="3" fill="none"/><circle r="168" stroke="#24433c" stroke-width="1.5" fill="none"/>
+    <g clip-path="url(#medallion)"><g transform="rotate(0)"><path d="M0 0Q-5 -66 32 -138" fill="none" stroke="#24433c" stroke-width="4"/>
+        <path d="M11 -77Q-42 -95 -26 -145Q10 -128 11 -77M7 -46Q36 -111 82 -88Q51 -47 7 -46" fill="#24433c"/>
+        <circle cx="31" cy="-136" r="16" fill="#a44d36"/></g>
+<g transform="rotate(120)"><path d="M0 0Q-5 -66 32 -138" fill="none" stroke="#24433c" stroke-width="4"/>
+        <path d="M11 -77Q-42 -95 -26 -145Q10 -128 11 -77M7 -46Q36 -111 82 -88Q51 -47 7 -46" fill="#24433c"/>
+        <circle cx="31" cy="-136" r="16" fill="#a44d36"/></g>
+<g transform="rotate(240)"><path d="M0 0Q-5 -66 32 -138" fill="none" stroke="#24433c" stroke-width="4"/>
+        <path d="M11 -77Q-42 -95 -26 -145Q10 -128 11 -77M7 -46Q36 -111 82 -88Q51 -47 7 -46" fill="#24433c"/>
+        <circle cx="31" cy="-136" r="16" fill="#a44d36"/></g><circle r="44" fill="#e6ca73"/><g transform="rotate(0)"><ellipse cy="-23" rx="7" ry="18" fill="#a44d36"/></g>
+<g transform="rotate(45)"><ellipse cy="-23" rx="7" ry="18" fill="#a44d36"/></g>
+<g transform="rotate(90)"><ellipse cy="-23" rx="7" ry="18" fill="#a44d36"/></g>
+<g transform="rotate(135)"><ellipse cy="-23" rx="7" ry="18" fill="#a44d36"/></g>
+<g transform="rotate(180)"><ellipse cy="-23" rx="7" ry="18" fill="#a44d36"/></g>
+<g transform="rotate(225)"><ellipse cy="-23" rx="7" ry="18" fill="#a44d36"/></g>
+<g transform="rotate(270)"><ellipse cy="-23" rx="7" ry="18" fill="#a44d36"/></g>
+<g transform="rotate(315)"><ellipse cy="-23" rx="7" ry="18" fill="#a44d36"/></g><circle r="9" fill="#24433c"/></g>
+  </g>
+  <text y="777" font-size="25" letter-spacing="2">FRANCES HODGSON BURNETT</text>
+  <text y="853" fill="#24433c" font-size="19" letter-spacing="4">10</text>
+</g>
+</svg>

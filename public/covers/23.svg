@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<title>The Time Machine by H. G. Wells</title>
+<defs><clipPath id="medallion"><circle r="166"/></clipPath></defs>
+<rect width="600" height="900" fill="#e29d5d"/>
+<g fill="none" stroke="#733f39">
+  <rect x="20" y="20" width="560" height="860" stroke-width="3"/>
+  <rect x="28" y="28" width="544" height="844"/>
+  <path d="M104 69H190M410 69H496M112 817H488" stroke-width="2"/>
+</g>
+<g transform="translate(300 0)" fill="#172e3f" text-anchor="middle" font-family="Georgia, serif">
+  <text y="76" font-size="19" letter-spacing="6">EX LIBRIS</text>
+  <text y="176.2" font-size="84">The Time</text>
+<text y="263.6" font-size="84">Machine</text>
+  <g transform="translate(0 511)">
+    <circle r="177" stroke="#733f39" stroke-width="3" fill="none"/><circle r="168" stroke="#172e3f" stroke-width="1.5" fill="none"/>
+    <g clip-path="url(#medallion)"><g transform="rotate(0)"><ellipse rx="156" ry="66" fill="none" stroke="#172e3f" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#733f39"/></g>
+<g transform="rotate(72)"><ellipse rx="156" ry="66" fill="none" stroke="#172e3f" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#733f39"/></g>
+<g transform="rotate(144)"><ellipse rx="156" ry="66" fill="none" stroke="#172e3f" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#733f39"/></g>
+<g transform="rotate(216)"><ellipse rx="156" ry="66" fill="none" stroke="#172e3f" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#733f39"/></g>
+<g transform="rotate(288)"><ellipse rx="156" ry="66" fill="none" stroke="#172e3f" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#733f39"/></g><circle r="34" fill="#733f39"/><path d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#e29d5d"/></g>
+  </g>
+  <text y="777" font-size="32" letter-spacing="2">H. G. WELLS</text>
+  <text y="853" fill="#172e3f" font-size="19" letter-spacing="4">23</text>
+</g>
+</svg>

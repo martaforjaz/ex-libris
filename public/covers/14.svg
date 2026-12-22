@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<title>Great Expectations by Charles Dickens</title>
+<defs><clipPath id="medallion"><circle r="166"/></clipPath></defs>
+<rect width="600" height="900" fill="#b7ccd0"/>
+<g fill="none" stroke="#aa5134">
+  <rect x="20" y="20" width="560" height="860" stroke-width="3"/>
+  <rect x="28" y="28" width="544" height="844"/>
+  <path d="M104 69H190M410 69H496M112 817H488" stroke-width="2"/>
+</g>
+<g transform="translate(300 0)" fill="#203342" text-anchor="middle" font-family="Georgia, serif">
+  <text y="76" font-size="19" letter-spacing="6">EX LIBRIS</text>
+  <text y="179.4" font-size="68">Great</text>
+<text y="250.1" font-size="68">Expectations</text>
+  <g transform="translate(0 511)">
+    <circle r="177" stroke="#aa5134" stroke-width="3" fill="none"/><circle r="168" stroke="#203342" stroke-width="1.5" fill="none"/>
+    <g clip-path="url(#medallion)"><g transform="rotate(0)"><ellipse rx="156" ry="58" fill="none" stroke="#203342" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#aa5134"/></g>
+<g transform="rotate(72)"><ellipse rx="156" ry="58" fill="none" stroke="#203342" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#aa5134"/></g>
+<g transform="rotate(144)"><ellipse rx="156" ry="58" fill="none" stroke="#203342" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#aa5134"/></g>
+<g transform="rotate(216)"><ellipse rx="156" ry="58" fill="none" stroke="#203342" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#aa5134"/></g>
+<g transform="rotate(288)"><ellipse rx="156" ry="58" fill="none" stroke="#203342" stroke-width="2.2"/>
+        <circle cx="-156" r="7" fill="#aa5134"/></g><circle r="34" fill="#aa5134"/><path d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#b7ccd0"/></g>
+  </g>
+  <text y="777" font-size="32" letter-spacing="2">CHARLES DICKENS</text>
+  <text y="853" fill="#203342" font-size="19" letter-spacing="4">14</text>
+</g>
+</svg>

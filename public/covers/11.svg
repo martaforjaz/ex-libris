@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<title>Alice’s Adventures in Wonderland by Lewis Carroll</title>
+<defs><clipPath id="medallion"><circle r="166"/></clipPath></defs>
+<rect width="600" height="900" fill="#21536a"/>
+<g fill="none" stroke="#f19280">
+  <rect x="20" y="20" width="560" height="860" stroke-width="3"/>
+  <rect x="28" y="28" width="544" height="844"/>
+  <path d="M104 69H190M410 69H496M112 817H488" stroke-width="2"/>
+</g>
+<g transform="translate(300 0)" fill="#faf0dc" text-anchor="middle" font-family="Georgia, serif">
+  <text y="76" font-size="19" letter-spacing="6">EX LIBRIS</text>
+  <text y="149.1" font-size="61">Alice’s</text>
+<text y="212.5" font-size="61">Adventures</text>
+<text y="276.0" font-size="61">in Wonderland</text>
+  <g transform="translate(0 511)">
+    <circle r="177" stroke="#f19280" stroke-width="3" fill="none"/><circle r="168" stroke="#faf0dc" stroke-width="1.5" fill="none"/>
+    <g clip-path="url(#medallion)"><g transform="rotate(0)"><path fill="#f19280" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#faf0dc" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(45)"><path fill="#f19280" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#faf0dc" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(90)"><path fill="#f19280" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#faf0dc" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(135)"><path fill="#f19280" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#faf0dc" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(180)"><path fill="#f19280" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#faf0dc" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(225)"><path fill="#f19280" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#faf0dc" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(270)"><path fill="#f19280" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#faf0dc" d="M0 -158L-31 -76L0 -36Z"/></g>
+<g transform="rotate(315)"><path fill="#f19280" d="M0 -158L31 -76L0 -36Z"/>
+        <path fill="#faf0dc" d="M0 -158L-31 -76L0 -36Z"/></g><g transform="rotate(0)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#faf0dc"/></g>
+<g transform="rotate(45)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#faf0dc"/></g>
+<g transform="rotate(90)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#faf0dc"/></g>
+<g transform="rotate(135)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#faf0dc"/></g>
+<g transform="rotate(180)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#faf0dc"/></g>
+<g transform="rotate(225)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#faf0dc"/></g>
+<g transform="rotate(270)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#faf0dc"/></g>
+<g transform="rotate(315)"><path transform="rotate(22.5) translate(0 -128) scale(.55)" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#faf0dc"/></g><circle r="26" stroke="#faf0dc" stroke-width="4" fill="none"/></g>
+  </g>
+  <text y="777" font-size="32" letter-spacing="2">LEWIS CARROLL</text>
+  <text y="853" fill="#faf0dc" font-size="19" letter-spacing="4">11</text>
+</g>
+</svg>

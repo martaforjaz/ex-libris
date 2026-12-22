@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<title>Sense and Sensibility by Jane Austen</title>
+<defs><clipPath id="medallion"><circle r="166"/></clipPath></defs>
+<rect width="600" height="900" fill="#ab5738"/>
+<g fill="none" stroke="#efd2a0">
+  <rect x="20" y="20" width="560" height="860" stroke-width="3"/>
+  <rect x="28" y="28" width="544" height="844"/>
+  <path d="M104 69H190M410 69H496M112 817H488" stroke-width="2"/>
+</g>
+<g transform="translate(300 0)" fill="#fff5dd" text-anchor="middle" font-family="Georgia, serif">
+  <text y="76" font-size="19" letter-spacing="6">EX LIBRIS</text>
+  <text y="178.2" font-size="74">Sense and</text>
+<text y="255.2" font-size="74">Sensibility</text>
+  <g transform="translate(0 511)">
+    <circle r="177" stroke="#efd2a0" stroke-width="3" fill="none"/><circle r="168" stroke="#fff5dd" stroke-width="1.5" fill="none"/>
+    <g clip-path="url(#medallion)"><circle cx="52" cy="-55" r="74" fill="#efd2a0"/><path d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#fff5dd" transform="translate(-84 -84) scale(.6)"/>
+    <path d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z" fill="#fff5dd" transform="translate(98 -24) scale(.38)"/><path d="M-172 24Q-100 -48 0 24T172 24V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 36Q-100 -33 0 36T172 36V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 48Q-100 -18 0 48T172 48V210H-172Z"
+        fill="#ab5738" stroke="#efd2a0" stroke-width="4"/>
+<path d="M-172 60Q-100 -3 0 60T172 60V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 72Q-100 12 0 72T172 72V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 84Q-100 27 0 84T172 84V210H-172Z"
+        fill="#ab5738" stroke="#efd2a0" stroke-width="4"/>
+<path d="M-172 96Q-100 42 0 96T172 96V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 108Q-100 57 0 108T172 108V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 120Q-100 72 0 120T172 120V210H-172Z"
+        fill="#ab5738" stroke="#efd2a0" stroke-width="4"/>
+<path d="M-172 132Q-100 87 0 132T172 132V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 144Q-100 102 0 144T172 144V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 156Q-100 117 0 156T172 156V210H-172Z"
+        fill="#ab5738" stroke="#efd2a0" stroke-width="4"/>
+<path d="M-172 168Q-100 132 0 168T172 168V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 180Q-100 147 0 180T172 180V210H-172Z"
+        fill="#ab5738" stroke="#fff5dd" stroke-width="4"/>
+<path d="M-172 192Q-100 162 0 192T172 192V210H-172Z"
+        fill="#ab5738" stroke="#efd2a0" stroke-width="4"/></g>
+  </g>
+  <text y="777" font-size="32" letter-spacing="2">JANE AUSTEN</text>
+  <text y="853" fill="#fff5dd" font-size="19" letter-spacing="4">05</text>
+</g>
+</svg>

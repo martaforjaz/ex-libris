@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<title>A Christmas Carol by Charles Dickens</title>
+<defs><clipPath id="medallion"><circle r="166"/></clipPath></defs>
+<rect width="600" height="900" fill="#143d32"/>
+<g fill="none" stroke="#d29755">
+  <rect x="20" y="20" width="560" height="860" stroke-width="3"/>
+  <rect x="28" y="28" width="544" height="844"/>
+  <path d="M104 69H190M410 69H496M112 817H488" stroke-width="2"/>
+</g>
+<g transform="translate(300 0)" fill="#f3e6c6" text-anchor="middle" font-family="Georgia, serif">
+  <text y="76" font-size="19" letter-spacing="6">EX LIBRIS</text>
+  <text y="178.2" font-size="74">A Christmas</text>
+<text y="255.2" font-size="74">Carol</text>
+  <g transform="translate(0 511)">
+    <circle r="177" stroke="#d29755" stroke-width="3" fill="none"/><circle r="168" stroke="#f3e6c6" stroke-width="1.5" fill="none"/>
+    <g clip-path="url(#medallion)"><g transform="rotate(0)"><ellipse cy="-78" rx="31" ry="82" fill="none" stroke="#f3e6c6" stroke-width="3"/>
+        <path d="M0 -134Q-30 -85 0 -40Q30 -85 0 -134" fill="#d29755"/></g>
+<g transform="rotate(51.42857142857143)"><ellipse cy="-78" rx="31" ry="82" fill="none" stroke="#f3e6c6" stroke-width="3"/>
+        <path d="M0 -134Q-30 -85 0 -40Q30 -85 0 -134" fill="#d29755"/></g>
+<g transform="rotate(102.85714285714286)"><ellipse cy="-78" rx="31" ry="82" fill="none" stroke="#f3e6c6" stroke-width="3"/>
+        <path d="M0 -134Q-30 -85 0 -40Q30 -85 0 -134" fill="#d29755"/></g>
+<g transform="rotate(154.28571428571428)"><ellipse cy="-78" rx="31" ry="82" fill="none" stroke="#f3e6c6" stroke-width="3"/>
+        <path d="M0 -134Q-30 -85 0 -40Q30 -85 0 -134" fill="#d29755"/></g>
+<g transform="rotate(205.71428571428572)"><ellipse cy="-78" rx="31" ry="82" fill="none" stroke="#f3e6c6" stroke-width="3"/>
+        <path d="M0 -134Q-30 -85 0 -40Q30 -85 0 -134" fill="#d29755"/></g>
+<g transform="rotate(257.14285714285717)"><ellipse cy="-78" rx="31" ry="82" fill="none" stroke="#f3e6c6" stroke-width="3"/>
+        <path d="M0 -134Q-30 -85 0 -40Q30 -85 0 -134" fill="#d29755"/></g>
+<g transform="rotate(308.57142857142856)"><ellipse cy="-78" rx="31" ry="82" fill="none" stroke="#f3e6c6" stroke-width="3"/>
+        <path d="M0 -134Q-30 -85 0 -40Q30 -85 0 -134" fill="#d29755"/></g><circle r="34" fill="#143d32" stroke="#f3e6c6" stroke-width="3"/><path fill="#f3e6c6" d="M0 -28Q2 -2 23 0Q2 2 0 28Q-2 2 -23 0Q-2 -2 0 -28Z"/></g>
+  </g>
+  <text y="777" font-size="32" letter-spacing="2">CHARLES DICKENS</text>
+  <text y="853" fill="#f3e6c6" font-size="19" letter-spacing="4">13</text>
+</g>
+</svg>

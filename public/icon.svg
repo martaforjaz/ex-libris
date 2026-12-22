@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Ex Libris</title>
+  <rect width="512" height="512" fill="#103d36"/>
+  <path fill="#f2be6d" d="M256 91Q260 145 303 149Q260 154 256 204Q252 154 209 149Q252 145 256 91Z"/>
+  <g fill="#fff1d5">
+    <path d="M100 170Q177 155 245 224V362Q175 300 100 310Z"/>
+    <path d="M412 170Q335 155 267 224V362Q337 300 412 310Z"/>
+  </g>
+  <path d="M87 335Q169 313 247 386H265Q343 313 425 335" stroke="#f2be6d" stroke-width="13" stroke-linecap="round" fill="none"/>
+</svg>
